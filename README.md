@@ -1,4 +1,4 @@
-# Digital Customer Journey & CRM Optimization – INFO 588 Capstone Project
+# Digital Customer Journey & CRM Optimization – Capstone Project
 
 ## Project Purpose
 A capstone consulting engagement for **NMCD Inc.** focused on mapping, testing, and optimizing the digital customer journey for its **AI-Powered Business Assessment Tool**, designed to help underrepresented entrepreneurs evaluate business health and funding readiness.
